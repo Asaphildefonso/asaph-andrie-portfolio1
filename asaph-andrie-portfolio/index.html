@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="The personal portfolio of Asaph Andrie R. Ildefonso — aspiring developer and cybersecurity enthusiast.">
+  <title>Asaph Andrie R. Ildefonso | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">A</span><span>ASAPH<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>Student developer from the Philippines</p>
+        <h1>Asaph Andrie<br>Ildefonso</h1>
+        <p class="hero-intro">I turn ideas into useful, secure web apps. Right now I’m building CyberGuard, a cybersecurity system for small businesses.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">See my projects</a><a class="text-link" href="#contact">Get in touch</a></div>
+      </div>
+      <figure class="portrait"><img src="assets/profile.jpg" alt="Portrait of Asaph Andrie R. Ildefonso" width="480" height="480" loading="eager"><figcaption><strong>Web development</strong><span>Cybersecurity</span></figcaption></figure>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><div><h2>A little <span class="gradient-text">about me.</span></h2></div><p class="section-aside">Curiosity is where every good project begins.</p></div>
+      <div class="about-grid">
+        <div class="about-main panel"><span class="quote-mark">“</span><h3>I believe technology is most powerful when it solves real problems.</h3><p>I’m an aspiring developer interested in creating clean, accessible, and practical web applications. I enjoy exploring how websites work, learning new tools, and improving my skills through hands-on projects.</p><p>My interest in cybersecurity also encourages me to think beyond appearance and functionality—to consider privacy, reliability, and the safety of the people who use the systems I build.</p></div>
+        <div class="about-details">
+          <div class="detail-card panel"><span class="detail-icon">⌂</span><div><small>BASED IN</small><strong>Philippines</strong></div></div>
+          <div class="detail-card panel"><span class="detail-icon">▤</span><div><small>Education</small><strong>Student / IT-related studies</strong><em>Institution and year level to be added</em></div></div>
+          <div class="detail-card panel"><span class="detail-icon">◎</span><div><small>Current goal</small><strong>Grow as a developer</strong><em>One project at a time</em></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><div><h2>Skills & <span class="gradient-text">toolkit.</span></h2></div><p class="section-aside">A growing set of tools I use to learn and build.</p></div>
+      <div class="skills-grid">
+        <article class="skill-panel panel"><div class="skill-head"><span class="skill-symbol">&lt;/&gt;</span><div><h3>Development</h3><p>Languages & web foundations</p></div></div><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>SQL · Fundamentals</span></div></article>
+        <article class="skill-panel panel"><div class="skill-head"><span class="skill-symbol">⌘</span><div><h3>Tools & Platforms</h3><p>My development workspace</p></div></div><div class="tag-list"><span>Visual Studio Code</span><span>Git</span><span>GitHub</span><span>Supabase</span><span>Browser DevTools</span></div></article>
+        <article class="skill-panel panel"><div class="skill-head"><span class="skill-symbol">◈</span><div><h3>Technical Interests</h3><p>Areas I’m exploring</p></div></div><div class="tag-list"><span>UI / UX Basics</span><span>Database Design</span><span>Web Security</span><span>Debugging</span><span>System Development</span></div></article>
+      </div>
+      <p class="note-line"><span>✳</span> Skills shown represent my current learning areas and hands-on experience, and continue to grow with every project.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><div><h2>Projects in <span class="gradient-text">progress.</span></h2></div><p class="section-aside">Learning by building real-world ideas.</p></div>
+      <div class="projects-grid">
+        <article class="project-card panel project-featured"><div class="project-art shot"><img src="assets/cyberguard-preview.jpg" alt="CyberGuard homepage showing the Security overview dashboard" width="1200" height="635" loading="lazy"><span class="shot-tag">CG—001</span></div><div class="project-info"><div class="project-meta"><span>Featured project</span><span>In development</span></div><h3>CyberGuard</h3><p>A cybersecurity risk and incident management system for small businesses. It brings together risk assessment, security controls, incident management, activity monitoring, and a security awareness center in one business workspace.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div><a class="project-link" href="mailto:asaphandrieildefonso@gmail.com?subject=CyberGuard%20Project">Ask about this project <span>↗</span></a></div></article>
+        <article class="project-card panel"><div class="project-art shot"><img src="assets/living-rock-preview.jpg" alt="The Living Rock Foursquare Gospel church website homepage" width="1200" height="636" loading="lazy"><span class="shot-tag">TLR—002</span></div><div class="project-info"><div class="project-meta"><span>Website project</span></div><h3>The Living Rock</h3><p>A responsive website for The Living Rock Foursquare Gospel church, featuring Sunday worship schedule, ministries, news, events, and a gallery with a warm, welcoming design.</p></div></article>
+        <article class="project-card panel project-wide"><div class="project-art portfolio-art"><div class="window-dots"><i></i><i></i><i></i></div><div class="mini-layout"><b>HELLO.</b><span>MY DIGITAL SPACE</span><div></div><div></div><div></div></div><span class="art-label">WEB DESIGN / PERSONAL BRAND</span></div><div class="project-info"><div class="project-meta"><span>Personal project</span><span>Completed</span></div><h3>Personal Portfolio</h3><p>A responsive portfolio website presenting my introduction, skills, selected work, and contact information in one place.</p><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><a class="project-link" href="#home">You’re viewing it <span>↗</span></a></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-inner"><div><h2>Have an idea?<br><span class="gradient-text">Let’s talk.</span></h2><p>I’m always open to learning, sharing ideas, and connecting with people who enjoy building useful things with technology.</p></div><div class="contact-card panel"><span class="contact-kicker">Email me</span><a class="email-link" href="mailto:asaphandrieildefonso@gmail.com">asaphandrieildefonso@gmail.com <span>↗</span></a><div class="contact-rule"></div><div class="social-row"><span>Elsewhere</span><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">A</span><span>ASAPH<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity.</p><span class="mono">© <span id="year"></span> ASAPH ANDRIE R. ILDEFONSO</span></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
